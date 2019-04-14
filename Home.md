@@ -12,8 +12,10 @@ Ensure that the following is ticked
 To disable, untick the following in Settings --> Home 
 - "Default Select Action - Show Information"
 
-## Mouse / Touch screen is not tested / supported, disable the following in Settings --> System Settings --> Input 
+## Mouse / Touch screen is not tested / supported
+Disable the following in Settings --> System Settings --> Input 
 - "Enable mouse and touch screen support"
 
-## Netflix Mode spotlight for Episodes is only showing "Continue Watching SxEx". Enable the following in Settings --> Netflix Mode for full info 
+## Netflix Mode spotlight for Episodes is only showing "Continue Watching SxEx". 
+Enable the following in Settings --> Netflix Mode for full info 
 - "Show full Spotlight info for Episodes"
