@@ -4,6 +4,7 @@ Common Questions:
 Ensure that the following are unticked in Settings --> Widgets 
 - "Display text labels on landscape widget" 
 - "Enable Widget Banners"
+
 Ensure that the following is ticked 
 - "Enable Clearlogos on Widgets"
 
